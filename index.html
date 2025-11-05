@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PEC2: Estudio de técnicas de visualización de datos</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      background: linear-gradient(135deg, #004C97, #007BFF);
+      color: white;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 5px;
+    }
+
+    header h2 {
+      font-size: 18px;
+      font-weight: 400;
+      color: #dfe9ff;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 40px auto;
+      max-width: 900px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    .card button {
+      background-color: #004C97;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 24px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .card button:hover {
+      background-color: #006be6;
+    }
+
+    .card h3 {
+      margin-top: 15px;
+      font-size: 18px;
+      color: #333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+      color: gray;
+      border-top: 1px solid #ddd;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PEC2: Estudio de técnicas de visualización de datos</h1>
+    <h2>Máster Data Science UOC - Visualización de Datos</h2>
+  </header>
+
+  <main>
+    <div class="buttons">
+
+      <div class="card">
+        <button onclick="window.location.href='infografia_desempleo_final.jpg'">Ver Infografía 1</button>
+        <h3>Infografía: Evolución del desempleo en Europa (2000–2025)</h3>
+      </div>
+
+      <div class="card">
+        <button onclick="window.location.href='mapa_poblacion_espana.html'">Ver Mapa 2</button>
+        <h3>Distribución de población por comunidades autónomas (2021)</h3>
+      </div>
+
+      <div class="card">
+        <button onclick="window.location.href='raincloud_sleep_profession.html'">Ver Gráfico 3</button>
+        <h3>Raincloud Plot: Horas de sueño según profesión o sector</h3>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Marc Nebot i Moyano
+  </footer>
+
+</body>
+</html>
